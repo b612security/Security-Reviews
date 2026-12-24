@@ -35,6 +35,7 @@ Reach out for a security review through Telegram [@windhustler](https://t.me/win
 29. [Centrifuge - Vaults V2](./reports/2026-11-Centrifuge-Vaults-V2.pdf)
 30. Undisclosed - Confidential defi
 31. [USHP - V2 compliance and Centrifuge V3.3.0](./reports/2026-11-USHP-V2-Compliance-Centrifuge-V3.3.0.pdf)
+32. Undisclosed - Confidential wrappers upgrade
 
 
 ## 2025
